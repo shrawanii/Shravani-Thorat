@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tutorial - Learn HTML Basics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">HTML Tutorial</h1>
+            <nav class="nav">
+                <a href="#intro">Introduction</a>
+                <a href="#basics">Basics</a>
+                <a href="#elements">Elements</a>
+                <a href="#examples">Examples</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Learn HTML from Scratch</h2>
+            <p class="hero-subtitle">Master the foundation of web development</p>
+            <p class="hero-inventor">Invented by Tim Berners-Lee</p>
+        </div>
+    </section>
+
+    <section id="intro" class="section">
+        <div class="container">
+            <h2 class="section-title">What is HTML?</h2>
+            <div class="content-with-image">
+                <div class="content-text">
+                    <div class="card">
+                        <p>HTML (HyperText Markup Language) is the standard markup language for creating web pages. It describes the structure of a web page using elements and tags.</p>
+                        <p>HTML was created by Tim Berners-Lee in 1991 and has evolved through multiple versions. The latest version, HTML5, introduced many new features including semantic elements, multimedia support, and improved form controls.</p>
+                        <ul class="feature-list">
+                            <li>✓ Easy to learn and use</li>
+                            <li>✓ Supported by all browsers</li>
+                            <li>✓ Foundation of web development</li>
+                            <li>✓ Works with CSS and JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="content-image">
+                    <img src="%20images/sta-je-html.jpg" alt="HTML Structure Diagram">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="basics" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">HTML Basics</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">📄</div>
+                    <h3>Structure</h3>
+                    <p>HTML documents have a basic structure with head and body sections.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏷️</div>
+                    <h3>Tags</h3>
+                    <p>Tags are used to mark up elements like headings, paragraphs, and links.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Attributes</h3>
+                    <p>Attributes provide additional information about HTML elements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="elements" class="section">
+        <div class="container">
+            <h2 class="section-title">Common HTML Elements</h2>
+            <div class="element-list">
+                <div class="element-item">
+                    <code>&lt;h1&gt; to &lt;h6&gt;</code>
+                    <span>Headings</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;p&gt;</code>
+                    <span>Paragraph</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;a&gt;</code>
+                    <span>Link</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;img&gt;</code>
+                    <span>Image</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;div&gt;</code>
+                    <span>Division</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;span&gt;</code>
+                    <span>Inline Container</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;ul&gt; &lt;ol&gt;</code>
+                    <span>Lists</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;form&gt;</code>
+                    <span>Form</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;table&gt;</code>
+                    <span>Table</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;button&gt;</code>
+                    <span>Button</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;input&gt;</code>
+                    <span>Input Field</span>
+                </div>
+                <div class="element-item">
+                    <code>&lt;section&gt;</code>
+                    <span>Section</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">HTML Document Structure</h2>
+            <div class="content-with-image reverse">
+                <div class="content-image">
+                    <img src="%20images/html-document-structure.jpg" alt="HTML Document Tree">
+                </div>
+                <div class="content-text">
+                    <div class="card">
+                        <h3>Understanding the DOM</h3>
+                        <p>Every HTML document follows a tree-like structure called the Document Object Model (DOM). This hierarchical structure helps browsers understand and render your content.</p>
+                        <div class="info-box">
+                            <h4>Key Components:</h4>
+                            <p><strong>&lt;!DOCTYPE html&gt;</strong> - Declares the document type</p>
+                            <p><strong>&lt;html&gt;</strong> - Root element of the page</p>
+                            <p><strong>&lt;head&gt;</strong> - Contains metadata and links</p>
+                            <p><strong>&lt;body&gt;</strong> - Contains visible content</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">HTML Semantic Elements</h2>
+            <div class="semantic-grid">
+                <div class="semantic-card">
+                    <div class="semantic-icon">📋</div>
+                    <h3>&lt;header&gt;</h3>
+                    <p>Represents introductory content or navigation links</p>
+                </div>
+                <div class="semantic-card">
+                    <div class="semantic-icon">🧭</div>
+                    <h3>&lt;nav&gt;</h3>
+                    <p>Contains navigation links for the website</p>
+                </div>
+                <div class="semantic-card">
+                    <div class="semantic-icon">📄</div>
+                    <h3>&lt;main&gt;</h3>
+                    <p>Specifies the main content of the document</p>
+                </div>
+                <div class="semantic-card">
+                    <div class="semantic-icon">📰</div>
+                    <h3>&lt;article&gt;</h3>
+                    <p>Represents independent, self-contained content</p>
+                </div>
+                <div class="semantic-card">
+                    <div class="semantic-icon">📑</div>
+                    <h3>&lt;section&gt;</h3>
+                    <p>Defines sections in a document</p>
+                </div>
+                <div class="semantic-card">
+                    <div class="semantic-icon">🔻</div>
+                    <h3>&lt;footer&gt;</h3>
+                    <p>Contains footer information and links</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="examples" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Code Examples</h2>
+            
+            <div class="example-section">
+                <h3>Basic HTML Page</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h3>Creating Links and Images</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Creating a link --&gt;
+&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;
+
+&lt;!-- Adding an image --&gt;
+&lt;img src="image.jpg" alt="Description"&gt;
+
+&lt;!-- Image with link --&gt;
+&lt;a href="page.html"&gt;
+  &lt;img src="logo.png" alt="Logo"&gt;
+&lt;/a&gt;</code></pre>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h3>Creating Lists</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+  &lt;li&gt;Learn HTML&lt;/li&gt;
+  &lt;li&gt;Learn CSS&lt;/li&gt;
+  &lt;li&gt;Build Projects&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">HTML Forms</h2>
+            <div class="content-with-image">
+                <div class="content-text">
+                    <div class="card">
+                        <h3>Interactive Forms</h3>
+                        <p>HTML forms allow users to input data and interact with your website. Forms are essential for login pages, contact forms, surveys, and more.</p>
+                        <div class="code-block">
+                            <pre><code>&lt;form action="/submit" method="POST"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  
+  &lt;label for="email"&gt;Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email"&gt;
+  
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-image">
+                    <img src="%20images/Registration-Form-–-1.png" alt="HTML Forms Example">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Best Practices</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">📝</div>
+                    <h3>Use Semantic HTML</h3>
+                    <p>Use meaningful tags like &lt;header&gt;, &lt;nav&gt;, &lt;article&gt; instead of generic &lt;div&gt; elements for better accessibility and SEO.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">♿</div>
+                    <h3>Add Alt Text</h3>
+                    <p>Always include descriptive alt attributes for images to improve accessibility for screen readers.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🎯</div>
+                    <h3>Proper Nesting</h3>
+                    <p>Ensure elements are properly nested and closed. Use indentation to make your code readable.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">✅</div>
+                    <h3>Validate Your Code</h3>
+                    <p>Use HTML validators to check for errors and ensure your code follows web standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 HTML Tutorial. Happy Learning!</p>
+        </div>
+    </footer>
+</body>
+</html>
